@@ -1,0 +1,154 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="dashboard">
+
+    <aside class="sidebar">
+        <div class="brand">
+            <div class="brand-icon">🎓</div>
+            <span>EduManage</span>
+        </div>
+
+        <p class="menu-label">MAIN MENU</p>
+        <a class="menu-item active" href="#">▦ <span>Dashboard</span></a>
+        <a class="menu-item" href="#students">♙ <span>Students</span></a>
+        <a class="menu-item" href="#add-student">＋ <span>Add Student</span></a>
+
+        <div class="sidebar-bottom">
+            <div class="help-card">
+                <span>💜</span>
+                <h3>Need help?</h3>
+                <p>Manage your student records with ease.</p>
+            </div>
+            <p class="sidebar-footer">Student Management System</p>
+        </div>
+    </aside>
+
+    <main class="main-content">
+
+        <header class="topbar">
+            <div>
+                <h1>Dashboard</h1>
+                <p>Welcome back! Here's your student overview.</p>
+            </div>
+            <div class="profile">
+                <div class="avatar">P</div>
+                <div>
+                    <strong>Admin</strong>
+                    <small>Administrator</small>
+                </div>
+            </div>
+        </header>
+
+        <section class="welcome-banner">
+            <div>
+                <span class="welcome-label">STUDENT PORTAL</span>
+                <h2>Manage your students<br>in one place ✨</h2>
+                <p>Keep track of student information easily.</p>
+                <a href="#add-student" class="banner-button">＋ Add New Student</a>
+            </div>
+            <div class="banner-art">📚</div>
+        </section>
+
+        <section class="stats">
+            <div class="stat-card">
+                <div class="stat-icon purple">👥</div>
+                <p>Total Students</p>
+                <h2 id="totalStudents">0</h2>
+                <small>Registered students</small>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-icon pink">🎓</div>
+                <p>Courses</p>
+                <h2 id="totalCourses">0</h2>
+                <small>Different courses</small>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-icon blue">📋</div>
+                <p>Records</p>
+                <h2 id="totalRecords">0</h2>
+                <small>Student records</small>
+            </div>
+        </section>
+
+        <section class="content-grid">
+
+            <div class="panel form-panel" id="add-student">
+                <div class="panel-heading">
+                    <div>
+                        <h2>Add New Student</h2>
+                        <p>Enter the student details</p>
+                    </div>
+                    <span class="panel-icon">＋</span>
+                </div>
+
+                <form id="studentForm">
+                    <label for="name">Student Name</label>
+                    <input type="text" id="name" placeholder="Enter full name" required>
+
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" placeholder="Enter email address" required>
+
+                    <label for="course">Course</label>
+                    <input type="text" id="course" placeholder="Enter course name" required>
+
+                    <label for="age">Age</label>
+                    <input type="number" id="age" placeholder="Enter age" min="1" required>
+
+                    <button type="submit" id="submitButton">＋ Add Student</button>
+                </form>
+            </div>
+
+            <div class="panel students-panel" id="students">
+                <div class="panel-heading">
+                    <div>
+                        <h2>Student Details</h2>
+                        <p>View and manage all students</p>
+                    </div>
+                    <span class="panel-icon">👥</span>
+                </div>
+
+                <div class="search-box">
+                    <span>⌕</span>
+                    <input type="text" id="searchInput" placeholder="Search students...">
+                </div>
+
+                <div class="table-wrapper">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>STUDENT</th>
+                                <th>EMAIL</th>
+                                <th>COURSE</th>
+                                <th>AGE</th>
+                                <th>ACTIONS</th>
+                            </tr>
+                        </thead>
+                        <tbody id="studentList"></tbody>
+                    </table>
+                </div>
+                <p class="table-note" id="studentMessage">Showing all students</p>
+            </div>
+
+        </section>
+
+        <footer>Made with 💜 | EduManage Student Dashboard</footer>
+
+    </main>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
+
+
